@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "jev",
+  "description": "jev, a Claude Code mod that routes each turn to the right model and effort by task type.",
+  "owner": { "name": "galfredev", "url": "https://github.com/galfredevs" },
+  "plugins": [
+    {
+      "name": "jev",
+      "source": "./",
+      "description": "Picks the model, reasoning effort and working method of each Claude Code turn by task type."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "jev",
+  "version": "1.1.0",
+  "description": "Picks the model, reasoning effort and working method of each turn by task type (plan, implement, debug, review, UI, writing, explore, chat), for the best result rather than the cheapest. Spanish or English.",
+  "author": { "name": "galfredev", "url": "https://galfredev.com" },
+  "homepage": "https://github.com/galfredevs/jev",
+  "repository": "https://github.com/galfredevs/jev",
+  "license": "MIT",
+  "keywords": ["model-routing", "effort", "mod", "hooks"],
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language / Idioma",
+      "description": "Language of the method notes, the status line and /jev. es: español; en: English.",
+      "default": "es",
+      "options": ["es", "en"]
+    },
+    "thinking_model": {
+      "type": "string",
+      "title": "Thinking model",
+      "description": "Model for plans and reviews, and for the jev:revisor subagent. Pick opus if your account has no Fable.",
+      "default": "fable",
+      "options": ["fable", "opus", "sonnet"]
+    },
+    "building_model": {
+      "type": "string",
+      "title": "Building model",
+      "description": "Model for code, bugs, UI and writing.",
+      "default": "opus",
+      "options": ["opus", "sonnet", "fable"]
+    }
+  }
+}

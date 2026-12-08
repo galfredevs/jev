@@ -1,0 +1,46 @@
+chat	che, ¿qué diferencia hay entre useMemo y useCallback?
+chat	gracias, buenísimo
+chat	¿qué versión de Node tengo que usar con Next 15?
+explore	dónde se calcula el total de la factura en este repo
+explore	explicame cómo está armado el flujo de login, qué archivos intervienen
+explore	fijate qué endpoints usan la tabla de turnos
+explore	listame qué variables de entorno lee la app
+plan	quiero sumar multi-empresa al sistema, armame un plan de cómo encararlo sin romper lo que hay
+plan	pensemos la arquitectura para el bot de whatsapp que cotiza, qué piezas necesita
+plan	comparame Railway vs Cloudflare Workers para este backend y recomendame uno
+plan	investigá cómo hacen otros para conciliar pagos de mercado pago y proponé un diseño
+implement	sumá un endpoint para exportar los clientes a csv
+implement	agregale paginación a la tabla de órdenes
+implement	dale, armalo así
+implement	migrá los formularios a react-hook-form con zod
+implement	commiteá todo y abrí el PR
+debug	el login tira 500 en producción desde ayer, fijate qué pasa
+debug	los tests de facturación fallan en CI pero en local pasan
+debug	cuando recargo la página se duplica el cobro
+debug	la app se cuelga al abrir la pantalla de stock en android
+review	revisá el diff de esta rama antes de mergear
+review	mirá este PR y decime si hay algo que rompa
+review	revisame el plan que armé en docs/plan.md, buscá huecos
+ui	rediseñá la home, que se vea más editorial y menos genérica
+ui	el modal de pago se ve mal en mobile, acomodalo a 390px
+ui	armá la pantalla de onboarding con tres pasos y animación suave
+ui	cambiá la paleta a tonos marrones y la tipografía de títulos
+writing	escribime el mensaje para el cliente explicando la demora, en tono cercano
+writing	reescribí el README para que se entienda en dos minutos
+writing	redactá la propuesta comercial con los tres planes
+chat	what's the difference between useMemo and useCallback?
+chat	thanks, that's great
+explore	where is the invoice total computed in this repo
+explore	list the environment variables the app reads
+plan	I want to add multi-tenancy to the system, give me a plan that doesn't break what's there
+plan	compare Railway and Cloudflare Workers for this backend and recommend one
+implement	add an endpoint to export customers as csv
+implement	go ahead, build it that way
+debug	login returns 500 in production since yesterday, find out why
+debug	the billing tests fail in CI but pass locally
+review	review this branch's diff before merging
+review	look at this PR and tell me if anything breaks
+ui	redesign the home page so it looks more editorial and less generic
+ui	the payment modal looks broken on mobile, fix it at 390px
+writing	write the message to the client explaining the delay, in a warm tone
+writing	rewrite the README so it can be understood in two minutes
