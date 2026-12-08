@@ -53,7 +53,7 @@ Requirements: Claude Code 2.1.275 or newer (tested on 2.1.339). If your account 
 
 ## Installing jev for someone (notes for agents)
 
-You are an agent and a person asked you to install jev. Follow these steps in order. Talk to the person in their language, ask everything in step 2 in one message, and install nothing before they answer.
+You are an agent and a person asked you to install jev. Follow these steps in order and talk to the person in their language. Step 2 is not optional: ask its three questions in one message and install nothing until the person answers, even when you could guess the answers from their settings. If you cannot ask in this conversation, end your reply with the three questions and stop.
 
 What you are installing: a plugin for Claude Code. It runs inside the person's Claude Code sessions, classifies each prompt with one Haiku request through their own Claude session, and changes the model and the reasoning effort of that turn. It makes no network requests of its own and writes no files. All of its code is `hooks/jev.ts` and `hooks/policy.ts`, about 500 lines, if the person wants it read first.
 
@@ -61,7 +61,7 @@ What you are installing: a plugin for Claude Code. It runs inside the person's C
    - `claude --version` answers with 2.1.275 or newer. If Claude Code is missing or older, say so and stop: installing or updating it is the person's decision.
    - `claude auth status` reports `"loggedIn": true`. If not, ask the person to sign in themselves (`claude`, then `/login`) and wait. Never handle their credentials, and do not repeat the account details that command prints.
    - `claude plugin list` does not show `jev@jev`. If it does, tell the person which version they have and offer `claude plugin update jev@jev` instead of a second install.
-   - Whether a fixed effort is configured: the `CLAUDE_CODE_EFFORT_LEVEL` environment variable, or `effortLevel` in `~/.claude/settings.json`. Claude Code gives that variable precedence over every other effort setting, so with it set the effort jev picks may not apply. Tell the person what you found and let them decide; do not edit their settings yourself.
+   - Whether a fixed effort is configured: the `CLAUDE_CODE_EFFORT_LEVEL` environment variable, or `effortLevel` in `~/.claude/settings.json`. Claude Code gives that variable precedence over every other effort setting, so with it set the effort jev picks may not apply. Tell the person what you found and let them decide; do not edit their settings yourself. Mention too any `modelSettings` entry in that file that fixes an effort per model.
 2. Ask the person, all at once:
    - The language of jev's notes and status line: Spanish (`es`) or English (`en`).
    - Whether their account can use Fable, the model jev sends plans and reviews to. If they do not know, offer to find out with `claude -p --model fable "Reply with: ok"`, which makes one small request. If it fails, the thinking model is `opus`.
